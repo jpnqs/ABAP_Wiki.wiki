@@ -1,0 +1,1 @@
+```CL_ABAP_ZIP``` Zum Zippen und Endzippen von Dateien aus dem Frontend
