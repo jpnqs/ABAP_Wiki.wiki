@@ -1,3 +1,5 @@
 | Funktionsbaustein            | Beschreibung                        |
 |------------------------------|-------------------------------------|
 | ```/SCMB/MDL_GUID_CONVERT``` | Konvertieren der Matid22 in Matid16 |
+| ```END_TIME_DETERMINE``` | Kalender: Endzeitpunkt (Datum/Uhrzeit) ermitteln |
+| ```START_TIME_DETERMINE``` | Kalender: Startzeitpunkt (Datum/Uhrzeit) ermitteln  |
