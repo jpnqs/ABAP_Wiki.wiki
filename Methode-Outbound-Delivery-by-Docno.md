@@ -1,13 +1,13 @@
 ## GET_ODO_BY_DOCNO
 
 ### Signatur
-| IT_DOCNO        | TYPE /SCWM/DLV_DOCNO_ITEMNO_TAB                            | Document Number                           |
+| Parameter       | Typing                                                     | Description                               |
 |-----------------|------------------------------------------------------------|-------------------------------------------|
+| IT_DOCNO        | TYPE /SCWM/DLV_DOCNO_ITEMNO_TAB                            | Document Number                           |
 | IV_LGNUM        | TYPE /SCWM/LGNUM                                           | Warehouse Number/Warehouse Complex        |
 | ET_ODO_HEADER   | TYPE /SCWM/DLV_HEADER_OUT_PRD_TAB                          | Delivery Header (PRD) for Read Operations |
 | ET_ODO_ITEMS    | TYPE /SCWM/DLV_ITEM_OUT_PRD_TAB                            | Delivery Item (PRD) for Read Operations   |
 | CX_STATIC_CHECK | Exceptions with Static and Dynamic Check of RAISING Clause |                                           |
-
 ### Code
 ```abap
     DATA: lo_dlv_mgr   TYPE REF TO /scwm/cl_dlv_management_prd,
