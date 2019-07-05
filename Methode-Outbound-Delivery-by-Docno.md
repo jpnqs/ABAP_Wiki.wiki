@@ -25,35 +25,35 @@
     ).
 
     ls_read_opts = VALUE #(
-      item_part_select = abap_true
+      item_part_select         = abap_true
       docflow_succ_1level_only = abap_true
-      data_retrival_only = abap_true
-      mix_in_object_instances = abap_true
+      data_retrival_only       = abap_true
+      mix_in_object_instances  = abap_true
     ).
 
     ls_inc_data = VALUE #(
-      head_partyloc = abap_true
-      head_date = abap_true
-      head_addmeas = abap_true
-      head_status = abap_true
-      head_refdoc = abap_true
-      head_transport = abap_true
-      head_status_dyn = abap_true
-      item_partyloc = abap_true
-      item_date = abap_true
-      item_addmeas = abap_true
-      item_status = abap_true
-      item_refdoc = abap_true
-      item_splittab = abap_true
-      item_hierarchy = abap_true
-      item_serialn = abap_true
-      item_od = abap_true
-      item_batchid = abap_true
-      item_chval = abap_true
+      head_partyloc    = abap_true
+      head_date        = abap_true
+      head_addmeas     = abap_true
+      head_status      = abap_true
+      head_refdoc      = abap_true
+      head_transport   = abap_true
+      head_status_dyn  = abap_true
+      item_partyloc    = abap_true
+      item_date        = abap_true
+      item_addmeas     = abap_true
+      item_status      = abap_true
+      item_refdoc      = abap_true
+      item_splittab    = abap_true
+      item_hierarchy   = abap_true
+      item_serialn     = abap_true
+      item_od          = abap_true
+      item_batchid     = abap_true
+      item_chval       = abap_true
       item_product_ext = abap_true
-      item_prcode = abap_true
-      item_account = abap_true
-      item_docflow = abap_true
+      item_prcode      = abap_true
+      item_account     = abap_true
+      item_docflow     = abap_true
     ).
 
     lo_dlv_mgr = NEW #( ).
