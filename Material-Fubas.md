@@ -1,0 +1,1 @@
+```/SAPAPO/DM_MATERIAL_GET``` -> Load material stuff by matid22
